@@ -1,0 +1,6 @@
+lockfile_version = 5
+
+[[tools.jactionlint]]
+version = "2.7.1"
+backend = "packslip:github.com/jdx/jactionlint"
+specifiers = ["2.7.1"]
