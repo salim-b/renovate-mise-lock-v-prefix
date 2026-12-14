@@ -1,6 +1,6 @@
 # Renovate rewrites a bare `mise` pin with the release tag's `v` prefix when a `mise.lock` is present
 
-Minimal reproduction for DISCUSSION_URL.
+Minimal reproduction for https://github.com/renovatebot/renovate/discussions/48961.
 
 ## Files
 
